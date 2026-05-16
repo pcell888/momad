@@ -1,0 +1,58 @@
+defaults:
+    exclude:
+        - "**/__pycache__/**"
+        - ".git"
+        - "**/*.pyc"
+        - "**/*.pyo"
+        - ".venv"
+        - ".idea"
+        - ".vscode"
+        - "*.log"
+        - ".codex"
+        - ".cursor"
+        - ".dockerignore"
+        - ".gitignore"
+        - "node_modules"
+        - "ai_steward.egg-info"
+        - ".env"
+        - ".pytest_cache"
+        - "**/.env.sample"
+        - "uv.lock"
+        - ".ruff_cache"
+        - "README.md"
+        - "frontend/.pnpm-store/**"
+        - "frontend/node_modules/**"
+        - "frontend/dist/**"
+
+servers:
+    test:
+        host: 192.168.1.248
+        port: 22
+        user: ubuntu
+        key_path: ~/.ssh/id_rsa
+        # password: qaz123456
+
+    prod:
+        host: 47.xx.xx.xx
+        port: 22
+        user: root
+        key_path: ~/.ssh/id_rsa
+
+projects:
+    ops:
+        local_path: /root/projects/ops-brain-vv
+        test:
+            remote_path: /home/ubuntu/WZQ/opt-brain
+        prod:
+            remote_path: /tmp/remote/A
+        exclude:
+            - "docs"
+
+    steward:
+        local_path: /root/projects/ai-steward
+        test:
+            remote_path: /home/ubuntu/WZQ/ai-steward
+        prod:
+            remote_path: /tmp/remote/A
+        exclude:
+            - "docs"

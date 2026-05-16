@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+nomad/__init__.py
+nomad/__main__.py
+nomad/cli.py
+nomad/config.py
+nomad/docker.py
+nomad/logger.py
+nomad/pool.py
+nomad/ssh.py
+nomad/sync.py
+nomad.egg-info/PKG-INFO
+nomad.egg-info/SOURCES.txt
+nomad.egg-info/dependency_links.txt
+nomad.egg-info/entry_points.txt
+nomad.egg-info/requires.txt
+nomad.egg-info/top_level.txt
